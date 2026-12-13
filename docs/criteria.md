@@ -29,6 +29,27 @@ approved.
 10. **Acknowledgement**: if accepted, maintainers will acknowledge OSL
     affiliation in `README.md` and public documentation where applicable.
 
+## Project relevance and significance
+
+**Meeting basic requirements does not automatically make a project a strong fit for the Alliance.** Reviewers should make an evidence-backed, qualitative judgment about whether its actual work is useful, credible, and appropriate for OSL. The goal is to select valuable projects, not maximize the acceptance rate.
+
+Review each application through these questions:
+
+1. **Who needs this software, and why?** Identify a concrete problem, audience, and meaningful open science, research, education, public-interest, or enabling open-source use case. A broad mission statement is insufficient on its own.
+2. **What works today?** Inspect an implemented capability, usable release, runnable example, reproducible workflow, or other working artifact. Distinguish demonstrated functionality from aspirations and roadmap promises.
+3. **Why is this project useful alongside existing tools?** Consider relevant alternatives and how this project addresses different user needs, accessibility, integrations, language or domain requirements, performance, reliability, pedagogy, or maintainability. Overlap is acceptable when justified; originality is not a requirement.
+4. **What evidence supports its value?** Look for concrete use, feedback, integrations, demonstrated user workflows, credible benchmarks, contributions, or reproducible examples. A young or small project can be valuable before it has widespread adoption.
+5. **Is the work responsibly maintained?** Consider understandable and modifiable code, appropriate documentation, verification and testing, a realistic development process, reachable maintainers, and continuity proportional to maturity and risk.
+6. **What makes Alliance membership mutually useful?** Confirm willingness and capacity to collaborate with OSL, including a named representative and meaningful contribution to shared work, rather than solely seeking a logo, promotion, funding, or access to limited programs.
+
+**No numeric relevance score or universal popularity threshold applies.** Do not require minimum GitHub stars, downloads, citations, institution prestige, novelty, number of maintainers, or a publication. Do not treat a green CI badge or polished AI-generated description as proof of usefulness.
+
+A reviewer should record a concise **significance assessment**: intended audience and need; demonstrated use case; relationship to relevant alternatives (or limitations of that comparison); strongest available evidence; uncertainties; and a reasoned human recommendation. Distinguish directly observed facts, applicant statements, inferences, and information that could not be verified. Seek a demonstration or specialist input when a material claim cannot be assessed from repository evidence.
+
+A project that meets formal baseline checks but lacks demonstrated substance, credible value, or sustainable human ownership may need improvement or deferral. Give specific, respectful feedback and a clear path for reconsideration.
+
+These principles are informed by the [JOSS review criteria](https://joss.readthedocs.io/en/latest/review_criteria.html), [pyOpenSci software scope guidance](https://www.pyopensci.org/software-peer-review/about/package-scope.html), and [rOpenSci software-review policies](https://devguide.ropensci.org/softwarereview_policies.html), adapted to OSL's broader language-independent membership program. **OSL is not a journal, certification body, or package-specific review service.** External publication or peer review is neither required nor sufficient for Alliance membership.
+
 ## Recommended criteria
 
 These items are not always required, but they help reviewers understand project
