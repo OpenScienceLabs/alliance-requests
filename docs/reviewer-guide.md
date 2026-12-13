@@ -21,6 +21,16 @@ follow-up checklist at the end. Expand **Detailed findings, evidence, and review
 scope** for the full rubric, evidence, and reviewer responsibilities. An updated
 evaluation also posts a short reply linking to the existing review comment.
 
+## Reviewing relevance and significance
+
+Before recommending Alliance membership, use the [relevance and significance criteria](criteria.md#project-relevance-and-significance) and the [project-review skill](../.agents/skills/project-review/SKILL.md) to explain **why the project is useful**, not merely whether it passes automated checks.
+
+Write a short evidence-backed assessment of **who needs the project, what core functionality demonstrably works, how it complements or differs from relevant alternatives, and why it is maintainable and worth supporting under OSL**. If comparisons or real-world use cannot be verified, identify the uncertainty and ask a focused question rather than guessing. A smaller, newer, or stable low-activity project should not be penalized for lack of popularity.
+
+Consider whether maintainers can meaningfully participate in Alliance collaboration. A technically compliant application may still be a poor fit when its purpose is too vague, the core functionality is unsubstantiated, maintainers cannot explain or maintain the code, or there is no credible reciprocal engagement. Explain any such concern with examples and a path to improve; do not use an opaque relevance score.
+
+AI and bot findings help structure evidence but **must not substitute for independent human judgment**. Read the actual code, documentation, and workflow evidence as needed, and ask for domain expertise where research or safety claims exceed your knowledge.
+
 ## Review principles
 
 - Ask for links and evidence, not only claims.

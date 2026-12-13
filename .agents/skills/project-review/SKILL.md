@@ -90,6 +90,22 @@ For every area, identify what is demonstrated, what is missing, why it matters, 
 
 Inspect README, documentation, examples, roadmap and stated users. Determine what problem the project solves, for whom, why it is useful beyond a one-off assignment or event, and how it complements existing alternatives. Overlap is acceptable when justified by accessibility, pedagogy, integration, performance, domain needs or another concrete benefit. Check whether at least one credible use case is supported by the implementation. Avoid requiring novelty, citations or widespread adoption. Flag vague ambitions, excessive breadth, misleading claims, or a purpose limited to securing program benefits.
 
+#### R1 significance and ecosystem assessment: required follow-up
+
+For **R1**, conduct a qualitative relevance review using *only supplied or independently verified evidence*. Specifically assess: (1) user/audience and real need; (2) actual implemented core use case; (3) ecosystem context and relevant alternatives; (4) demonstrated or credibly reproducible value; (5) accountable maintainability (using R2–R9 evidence); and (6) mutual value and participation in the OSL Alliance. The existence of a README, license, badges, CI or a generic mission statement does **not** establish relevance.
+
+Record a concise **significance brief** for human reviewers:
+- Intended users, problem and relevant OSL mission connection.
+- Implemented capability and linked demonstration or example, if observed.
+- Meaningful alternatives or overlapping projects, how the approaches differ, and any limitation in the comparison.
+- Strongest verified evidence of value, clearly distinguishing actual observations from applicant claims.
+- Material unknowns and targeted questions for maintainers or an appropriate domain expert.
+- A recommendation for focused human consideration or additional evidence, **not an admission decision**.
+
+Assess novelty, adoption, citations, downloads, institutional reputation and number of maintainers only as context when relevant. None is a universal threshold. An emerging project with a credible small-scale workflow may be a good candidate; a mature and quiet project can remain useful. Unexplained overlap warrants questions, not automatic failure. Never invent alternative projects, external users, user testimonials, benchmarks, functionality, publications, or source evidence. If the available evidence does not permit an ecosystem comparison or significance judgment, state that limitation and request human follow-up.
+
+**Automated preliminary-review compatibility:** The existing bot sends the skill and a bounded evidence bundle to the AI synthesis stage. In that mode, place the relevance assessment within the existing **R1 rationale** and available `questions` or `human_review_focus` fields. Use only evidence IDs provided by the bundle; express unavailable comparative evidence as uncertainty. Do not add JSON keys, new criterion IDs, numeric significance scores, or decision language forbidden by the output validator. The bot's readiness describes whether a *human review* can proceed, never whether Alliance membership should be granted. The human coordinator retains final judgment of significance and fit.
+
 ### R2. Maturity and development history
 
 Inspect meaningful changes over time, their authorship, messages, size, sequencing, issue links, releases and follow-up corrections. Look for iterative design, maintenance between feature additions, responsiveness to regressions, and decisions that can be understood from history. Examine concentration of effort and abrupt scope changes. A large commit can be justified by migration, refactoring or squash merge; determine context before judging. A mature project with infrequent changes may be healthy if supported users and current environments are served. Do not confuse repository creation date or latest push with sustained maintenance.
